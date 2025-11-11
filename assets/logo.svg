@@ -1,0 +1,12 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="80" viewBox="0 0 240 80">
+  <rect rx="12" width="240" height="80" fill="#0ea5e9"/>
+  <g transform="translate(16,16)">
+    <circle cx="22" cy="22" r="14" fill="#fff"/>
+    <circle cx="42" cy="30" r="10" fill="#22c55e"/>
+    <circle cx="30" cy="42" r="8"  fill="#f59e0b"/>
+  </g>
+  <text x="90" y="48" font-family="Arial, 'Noto Sans JP', sans-serif" font-size="20" fill="#fff" font-weight="700">
+    芦屋保育園 Ashiya Hoikuen
+  </text>
+</svg>

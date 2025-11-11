@@ -1,0 +1,36 @@
+
+/* Basic, clean, responsive styles */
+:root{
+  --bg:#ffffff;
+  --fg:#1a1a1a;
+  --muted:#6b7280;
+  --brand:#0ea5e9;
+  --brand-2:#22c55e;
+  --accent:#f59e0b;
+  --card:#f8fafc;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP", "Helvetica Neue", Arial, "Apple Color Emoji","Segoe UI Emoji", "Segoe UI Symbol", sans-serif;}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:1080px;margin:0 auto;padding:24px}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #e5e7eb;z-index:10}
+.navbar{display:flex;align-items:center;gap:16px;justify-content:space-between;padding:12px 24px}
+.nav-left{display:flex;align-items:center;gap:12px}
+.logo{display:inline-flex;align-items:center;gap:8px}
+.logo img{height:36px;width:auto}
+nav ul{list-style:none;display:flex;gap:16px;margin:0;padding:0;flex-wrap:wrap}
+.hero{padding:64px 24px;background:linear-gradient(135deg,var(--card),#fff)}
+.hero h1{font-size:clamp(28px,4vw,40px);margin:0 0 8px}
+.hero p{color:var(--muted);font-size:clamp(14px,2vw,18px);max-width:70ch}
+.btn{display:inline-block;border:1px solid var(--brand);color:#fff;background:var(--brand);padding:10px 18px;border-radius:10px;font-weight:600}
+.btn.secondary{background:#fff;color:var(--brand)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:18px}
+.card h3{margin-top:0}
+footer{margin-top:48px;border-top:1px solid #e5e7eb;padding:24px;color:var(--muted);font-size:14px}
+@media (max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.grid{grid-template-columns:1fr}nav ul{gap:10px}}
+table{width:100%;border-collapse:collapse}
+th,td{border:1px solid #e5e7eb;padding:8px;text-align:left}
+.notice{padding:12px 16px;border-left:4px solid var(--accent);background:#fff7ed;margin:16px 0;border-radius:8px}
